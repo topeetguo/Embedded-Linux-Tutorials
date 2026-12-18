@@ -47,3 +47,9 @@ Record the board revision, `uname -r`, `uname -m` and `ls /sys/class/leds/`. Com
 ## Lesson notes
 
 [Read the written walkthrough for Lesson 01](https://www.topeet.com/pages/rk3568-linux-drivers-01) for the GPIO polarity explanation, target checks and troubleshooting steps.
+
+## 02 · How does a mouse click reach your app?
+
+[Run the C exercise](./ep02/) · [Read the walkthrough](https://www.topeet.com/pages/rk3568-linux-drivers-02) · [Watch the 5:30 lesson](https://www.youtube.com/watch?v=2X5UX2KMgWo)
+
+Trace a button press through the Linux input subsystem. Count press and release pairs using synthetic records on a Linux computer. No physical device or special permissions are required.
