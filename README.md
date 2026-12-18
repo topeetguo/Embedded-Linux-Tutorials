@@ -42,3 +42,8 @@ pin=1 LED=off
 ## On the Linux target
 
 Record the board revision, `uname -r`, `uname -m` and `ls /sys/class/leds/`. Compare these with the [fault investigation at 05:24](https://youtu.be/8_dTzuEx0vQ?t=324). Check the actual schematic and kernel driver before controlling any GPIO. The mask is illustrative and does not identify a physical pin.
+
+
+## Lesson notes
+
+[Read the written walkthrough for Lesson 01](https://www.topeet.com/pages/rk3568-linux-drivers-01) for the GPIO polarity explanation, target checks and troubleshooting steps.
